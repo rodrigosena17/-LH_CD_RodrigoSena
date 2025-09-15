@@ -13,14 +13,7 @@ Com técnicas de ciência de dados, é possível compreender melhor quais caract
 1. **Clone o repositório utilizando Git**  
    ```bash
    git clone https://github.com/rodrigosena17/LH_CD_RodrigoSena
-
-   **Crie um ambiente virtual**
-   python -m venv venv
-
-   **Ative o ambiente virtual**
-   Linux/MacOS: source venv/bin/activate
-   Windows: venv\Scripts\activate
-
+   
    **Instale as dependências**
    pip install -r requirements.txt
 
